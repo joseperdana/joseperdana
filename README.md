@@ -8,11 +8,11 @@ Malang, Indonesia · [joseperdanat@gmail.com](mailto:joseperdanat@gmail.com) · 
 
 Targets: Backend / Full-Stack, iOS / Mobile, ML / AI engineering internships.
 
-> A claim asks you to trust me. Evidence lets you check. Every number below names where it came from, and every limitation is stated next to the number it limits.
+> A claim asks you to trust me. Evidence lets you check. I can open the artifact behind any figure below, and every limitation is stated next to the number it limits.
 
 ---
 
-## What sets the work apart
+## How I work
 
 - **Predictions written before the run.** VIOM has 37 `prediksi-*.md` files, each written before the experiment it predicts, plus 98 training runs and 111 experiment logs.
 - **A failed experiment, reported.** In MusicBrainstorm, EXP-07 (a per-octave chroma bias fix after Korzeniowski and Widmer, 2017) made every metric worse. It is written up with a diagnosis and an admission of what the experiment could not show.
@@ -56,7 +56,7 @@ A second model segments leftover feed in the tray: coverage error of 1.53 percen
 - **Training artifacts have no git authorship.** `runs/`, `data/` and `primary_dataset/` are gitignored, so provenance is documentary (args.yaml paths, dated logs, the 37 prediction files), not cryptographic.
 - **Teammate model work did not ship.** A YOLO26 m/l size pilot was rejected (22.5% vs 11.0% mean error), and a tabular notebook trained no model and became the documented backup formula.
 
-**Ownership.** Sole contributor on the repository's main branch; 93.8% of lines added across all branches; named model owner in CONTRIBUTING.md.
+**Ownership.** Sole contributor on the repository's main branch; 93.8% of lines added across all branches (git log --numstat); named model owner in CONTRIBUTING.md.
 
 **Where to check.** The ML repository is **private and lives on a teammate's account**, so there is no public link. I can walk through it on screen. The public artifact is the dataset: [huggingface.co/datasets/josetaneo/udang-vaname](https://huggingface.co/datasets/josetaneo/udang-vaname) (CC BY-NC 4.0, gated, 1,738 downloads, 314 annotated rows: madura_anotasi 221, madura_udang 69, sidoarjo_udang 24). Both split files record "Anotator tunggal: Jose", so I annotated it alone.
 
@@ -100,7 +100,7 @@ Stack: Python 3.12, FastAPI, Supabase (PostgreSQL, pgvector), InsightFace, ONNXR
 | Krumhansl-Schmuckler chromagram templates, **no training** | 33.33% | 42.39% |
 | Custom 1D-CNN | 36.35% | 46.25% |
 
-Classical signal processing with no training beat the AutoML baseline 3.5 times. The trained CNN (36.35%) edges past it only narrowly, which is worth knowing before anyone asks. The Core ML model is 188 KB.
+Classical signal processing with no training beat the AutoML baseline 3.5 times. The trained CNN (36.35%) edges past it only narrowly. The Core ML model is 188 KB.
 
 **EXP-06 (robustness).** 240 files re-recorded speaker to air to microphone in three conditions. The digital loopback control gave metrics byte-identical to clean (McNemar p = 1.0). Paired McNemar tests showed that ambient noise is the only significant degradation (accuracy 15.126%, p = 3.14e-06); the quiet room was not significant (32.92%, p = 0.7751).
 
@@ -121,7 +121,7 @@ Stack: PyTorch, coremltools, Create ML, NumPy/SciPy (STFT, chromagram), Apple Si
 | **shiflow**: guitar learning app (Apr 6-15) | 34 | 100 (34.0%, highest) | 5 |
 
 - **should-i-really** (SwiftUI, SwiftData): 32 unique story paths converging on 16 endings, derived from the content data. 86 commits carry a `CA7-` Jira ticket in the branch name; 87 merged pull requests; 10 Swift Testing suites with 23 `@Test` cases. I owned the profile page, timeline progress bar, game-state persistence tied to SwiftData, pause menu, the story-engine migration from dummy JSON to real content, and accessibility work (input labels, Dynamic Type).
-- **fih** (SpriteKit + SwiftUI): a teammate holds 185 of the 294 commits, so my share is not the point. I built the weather system end to end and the whole audio and haptics layer, and configured TestFlight signing. It is the only one of the three with TestFlight signing configured.
+- **fih** (SpriteKit + SwiftUI): a teammate holds 185 of the 294 commits, so my share is not the point. I built the weather system and the whole audio and haptics layer, and configured TestFlight signing. It is the only one of the three with TestFlight signing configured.
 - **shiflow** (SwiftUI, AVFoundation): I built the MetronomeManager and a single tempo source shared across exercise screens, which fixed beat and tick desync, plus the `Chord` data layer and chord audio.
 
 ---
@@ -142,5 +142,5 @@ Stack: PyTorch, coremltools, Create ML, NumPy/SciPy (STFT, chromagram), Apple Si
 
 ## Also
 
-- [Spam-Email-Detection](https://github.com/joseperdana/Spam-Email-Detection) (Jan 2025, coursework scale): TF-IDF + Multinomial Naive Bayes. The split happens before resampling, so the held-out set keeps its real 13% spam rate (0.99 weighted F1 on 572 messages). Two caveats apply to that score: the vectorizer was fitted before the split, and the "legitimate" class is a linguistics mailing list, so it will not generalise to a normal inbox.
+- [Spam-Email-Detection](https://github.com/joseperdana/Spam-Email-Detection) (Jan 2025, coursework scale): TF-IDF + Multinomial Naive Bayes. The split happens before resampling, so the held-out set keeps its real 13% spam rate (0.99 weighted F1 on 572 messages — weighted, so the 87% legitimate majority flatters it). Two caveats apply to that score: the vectorizer was fitted before the split, and the "legitimate" class is a linguistics mailing list, so it will not generalise to a normal inbox.
 - Digital Ministry & Youth Commission, GKI Bromo: system administrator and youth coordinator since Oct 2023.
